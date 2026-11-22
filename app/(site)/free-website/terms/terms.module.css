@@ -1,0 +1,166 @@
+/* Free-website Terms & Conditions. Same look as /policies. */
+
+.termsSection {
+  background: var(--bg-primary);
+  padding: 3rem 2rem 6rem;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.back {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.back a {
+  color: var(--ocean-cyan);
+  text-decoration: none;
+}
+
+.back a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.block {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  padding: 2.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+}
+
+.block::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-aurora);
+}
+
+.block h2 {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.block p {
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.block a {
+  color: var(--ocean-cyan);
+}
+
+.summary {
+  width: 100%;
+  margin-top: 1.5rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.summary th,
+.summary td {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.summary th {
+  width: 32%;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.summary td {
+  color: var(--text-secondary);
+}
+
+.clauseSection {
+  scroll-margin-top: 90px;
+}
+
+.clauseSection h3 {
+  margin: 2.25rem 0 1rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.clauses {
+  list-style: none;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.clauses > li {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.clauseNo {
+  font-weight: 600;
+  color: var(--ocean-cyan);
+  font-variant-numeric: tabular-nums;
+}
+
+.clauses ul {
+  margin: 0.5rem 0 0 1.25rem;
+}
+
+.clauses ul li {
+  margin-bottom: 0.3rem;
+  padding-left: 0.25rem;
+}
+
+.clauses ul li::marker {
+  color: var(--ember-red);
+}
+
+@media (max-width: 768px) {
+  .termsSection {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .block {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .block h2 {
+    font-size: 1.5rem;
+  }
+
+  .summary th,
+  .summary td {
+    display: block;
+    width: 100%;
+    padding: 0.35rem 0;
+    border: 0;
+  }
+
+  .summary tr {
+    display: block;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .clauses > li {
+    grid-template-columns: 2.5rem 1fr;
+  }
+}
