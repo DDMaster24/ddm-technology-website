@@ -12,6 +12,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
+  // Black Friday free-website offer (English and Afrikaans pages).
+  const offerModified = new Date('2026-11-22')
+  const offerLanguages = {
+    'en-ZA': `${baseUrl}/free-website`,
+    'af-ZA': `${baseUrl}/gratis-webwerf`,
+  }
+  const freeWebsiteRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/free-website`,
+      lastModified: offerModified,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+      alternates: { languages: offerLanguages },
+    },
+    {
+      url: `${baseUrl}/gratis-webwerf`,
+      lastModified: offerModified,
+      changeFrequency: 'weekly',
+      priority: 0.6,
+      alternates: { languages: offerLanguages },
+    },
+    {
+      url: `${baseUrl}/free-website/terms`,
+      lastModified: offerModified,
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+  ]
+
   return [
     {
       url: baseUrl,
@@ -199,6 +228,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    ...freeWebsiteRoutes,
     ...blogRoutes,
   ]
 }
