@@ -1,0 +1,144 @@
+/* DDM Planners pages. Uses the Ember Ocean tokens from app/globals.css. */
+
+.page { background: var(--bg-primary); }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 8rem 2rem 3.5rem;
+  background: linear-gradient(180deg, var(--bg-void), var(--bg-primary));
+  text-align: center;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  width: 640px;
+  height: 520px;
+  transform: translateX(-50%);
+  background: var(--gradient-glow-cool);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.heroInner { position: relative; z-index: 2; max-width: 880px; margin: 0 auto; }
+
+.langSwitch { display: flex; justify-content: flex-end; margin-bottom: 1.25rem; }
+.langLink {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border-default);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.langLink:hover { color: var(--text-primary); border-color: var(--border-ocean); }
+
+.badge {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-ember);
+  border-radius: 999px;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.12;
+  margin: 0 0 1.25rem;
+  color: var(--text-primary);
+}
+.lead { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.7; margin: 0 auto; max-width: 760px; }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  max-width: 880px;
+  margin: 2.5rem auto 0;
+}
+.fact {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.1rem 0.75rem;
+}
+.factValue { display: block; font-family: var(--font-display); font-size: 1.3rem; color: var(--text-primary); }
+.factLabel { display: block; margin-top: 0.3rem; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+
+.section { padding: 3rem 2rem; }
+.sectionAlt { background: var(--bg-secondary); }
+.inner { max-width: 880px; margin: 0 auto; }
+.wide { max-width: 1100px; margin: 0 auto; }
+.h2 { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin: 0 0 0.9rem; color: var(--text-primary); }
+.p { color: var(--text-secondary); line-height: 1.75; margin: 0 0 1.25rem; }
+.note { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin: 1rem 0 0; }
+
+.tableWrap { overflow-x: auto; border: 1px solid var(--border-default); border-radius: 14px; background: var(--bg-card); }
+.table { width: 100%; border-collapse: collapse; min-width: 480px; }
+.table th, .table td { text-align: left; padding: 0.85rem 1rem; border-bottom: 1px solid var(--border-subtle); color: var(--text-secondary); }
+.table th { color: var(--text-primary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; background: var(--bg-tertiary); }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table td:first-child { color: var(--text-primary); font-weight: 600; }
+.totalRow td { color: var(--text-primary); font-weight: 700; background: var(--bg-tertiary); }
+
+.downloadCard {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-ember);
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: var(--glow-ember-ocean);
+}
+.downloadImg { width: 100%; height: auto; border-radius: 8px; display: block; }
+.downloadBody .h2 { margin-top: 0; }
+
+.promoGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+.promoImg { width: 100%; height: auto; border-radius: 14px; display: block; }
+.bullets { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+.bullets li { position: relative; padding: 0.35rem 0 0.35rem 1.6rem; color: var(--text-secondary); line-height: 1.5; }
+.bullets li::before { content: ''; position: absolute; left: 0; top: 0.8rem; width: 8px; height: 8px; border-radius: 50%; background: var(--ocean-cyan); }
+.price { font-family: var(--font-display); font-size: 2rem; color: var(--text-primary); margin: 0 0 1rem; }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.9rem; margin-top: 2.5rem; }
+.thumbs img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border-subtle); display: block; }
+
+.faq { display: grid; gap: 0.75rem; }
+.faq details { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 0.2rem 1.1rem; }
+.faq summary { cursor: pointer; padding: 0.9rem 0; color: var(--text-primary); font-weight: 600; }
+.faq details[open] { border-color: var(--border-ocean); }
+.faq p { margin: 0 0 1rem; color: var(--text-secondary); line-height: 1.7; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.card img { width: 100%; height: auto; display: block; }
+.cardBody { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.5rem; flex: 1; }
+.cardBody h3 { font-family: var(--font-display); font-size: 1.35rem; margin: 0; color: var(--text-primary); }
+.cardBody p { margin: 0; color: var(--text-secondary); line-height: 1.65; }
+.cardActions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+.textLink { color: var(--ocean-cyan); text-decoration: none; }
+.textLink:hover { text-decoration: underline; }
+.tag { align-self: flex-start; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-ocean); color: var(--text-secondary); }
+
+@media (max-width: 768px) {
+  .hero { padding: 6.5rem 1.25rem 2.5rem; }
+  .section { padding: 2.25rem 1.25rem; }
+  .facts { grid-template-columns: repeat(2, 1fr); }
+  .downloadCard { grid-template-columns: 1fr; padding: 1.25rem; }
+  .downloadImg { max-width: 200px; margin: 0 auto; }
+  .promoGrid { grid-template-columns: 1fr; }
+}

@@ -41,6 +41,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
+  // DDM Planners: 2027 school calendar (EN + AF) and the planners shop page.
+  const plannersModified = new Date('2026-12-09')
+  const calendarLanguages = {
+    'en-ZA': `${baseUrl}/school-calendar-2027`,
+    'af-ZA': `${baseUrl}/skoolkalender-2027`,
+  }
+  const plannerRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/school-calendar-2027`,
+      lastModified: plannersModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: { languages: calendarLanguages },
+    },
+    {
+      url: `${baseUrl}/skoolkalender-2027`,
+      lastModified: plannersModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: { languages: calendarLanguages },
+    },
+    {
+      url: `${baseUrl}/planners`,
+      lastModified: plannersModified,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+  ]
+
   return [
     {
       url: baseUrl,
@@ -229,6 +258,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     ...freeWebsiteRoutes,
+    ...plannerRoutes,
     ...blogRoutes,
   ]
 }
