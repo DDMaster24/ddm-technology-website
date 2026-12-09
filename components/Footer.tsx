@@ -33,6 +33,8 @@ export default function Footer() {
               <Link href="/ai-readiness">AI Readiness Quiz</Link>
               <Link href="/tools/roi-calculator">AI ROI Calculator</Link>
               <Link href="/tools">All Tools</Link>
+              <Link href="/planners">DDM Planners</Link>
+              <Link href="/school-calendar-2027">Free 2027 School Calendar</Link>
             </div>
 
             <div className={styles.footerNavGroup}>
