@@ -5,9 +5,9 @@
 export const SITE_URL = 'https://ddmtech.co.za'
 
 /** Our store page on Teacha! (teacharesources.com). */
-export const TEACHA_STORE_URL = 'https://www.teacharesources.com/'
+export const TEACHA_STORE_URL = 'https://www.teacharesources.com/seller/ddm-planners/'
 /** The 2027 Teacher Planner listing on Teacha!. */
-export const TEACHA_PLANNER_URL = 'https://www.teacharesources.com/'
+export const TEACHA_PLANNER_URL = 'https://www.teacharesources.com/product/2027-teacher-planner-south-africa-caps-term-dates-english-afrikaans/'
 
 export const FREE_CALENDAR_PDF = '/downloads/2027-school-calendar-south-africa.pdf'
 
